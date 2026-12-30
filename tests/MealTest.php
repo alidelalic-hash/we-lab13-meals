@@ -12,7 +12,7 @@ class MealTest extends TestCase
                              'strArea' => 'Bosnian', 'strMealThumb' => 'burek.jpg']]];
 
         $this->assertSame(
-            [['name' => 'Pizza', 'category' => 'Beef', 'area' => 'Bosnian', 'image' => 'burek.jpg']],
+            [['name' => 'Burek', 'category' => 'Beef', 'area' => 'Bosnian', 'image' => 'burek.jpg']],
             Meal::summarize($raw)
         );
     }

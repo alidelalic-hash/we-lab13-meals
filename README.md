@@ -23,4 +23,4 @@ vendor/bin/phpunit                   # the unit tests
 
 ## Red run (not deployed)
 
-<paste the link of the red run here>
+https://github.com/alidelalic-hash/we-lab13-meals/actions/runs/52779806300
