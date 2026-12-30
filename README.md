@@ -1,6 +1,6 @@
 # Meal Search
 
-![CI](https://github.com/<your-username>/<your-repo>/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/alidelalic-hash/we-lab13-meals/actions/workflows/ci.yml/badge.svg)
 
 **Live:** https://<your-app>.up.railway.app   <!-- or https://<your-app>.onrender.com -->
 
